@@ -18,7 +18,7 @@ This is a beginner-level disease prediction web application created using **HTML
 ## 📁 Project Structure
 
 ```
-disease-prediction-app/
+Disease-prediction/
 ├── static/                 # CSS files
 ├── templates/              # HTML templates
 ├── model/                  # Pretrained model file
@@ -35,8 +35,8 @@ disease-prediction-app/
 ### 🔹 Step 1: Download or Clone the Project
 
 ```bash
-git clone https://github.com/your-username/disease-prediction-app.git
-cd disease-prediction-app
+git clone https://github.com/talha-shahzad/Disease-prediction.git
+cd Disease-prediction
 ```
 
 ### 🔹 Step 2: Run the App
